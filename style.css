@@ -1,0 +1,95 @@
+/* APP BACKGROUND */
+.stApp {
+    background: linear-gradient(135deg, #C1E8FF 0%, #7DA0CA 100%);
+}
+
+/* SIDEBAR */
+section[data-testid="stSidebar"] {
+    background: #052659;
+}
+
+section[data-testid="stSidebar"] * {
+    color: white !important;
+}
+
+/* LABELS */
+label {
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    color: white !important;
+}
+
+/* SELECT BOX */
+div[data-baseweb="select"] > div {
+    background-color: white !important;
+    border-radius: 14px !important;
+    border: 1px solid #5483B3 !important;
+    min-height: 50px !important;
+    box-shadow: 0 4px 12px rgba(2,16,36,0.08);
+}
+
+/* SELECTED TEXT */
+div[data-baseweb="select"] span {
+    color: #021024 !important;
+    font-weight: 600 !important;
+    background: transparent !important;
+}
+
+/* REMOVE WHITE ON WHITE ISSUE */
+div[data-baseweb="select"] div {
+    color: #021024 !important;
+    background-color: white !important;
+}
+
+/* DROPDOWN MENU */
+div[role="listbox"] {
+    background: white !important;
+    color: #021024 !important;
+    border-radius: 12px !important;
+}
+
+div[role="option"] {
+    color: #021024 !important;
+    background: white !important;
+}
+
+div[role="option"]:hover {
+    background: #C1E8FF !important;
+}
+
+/* BUTTONS */
+.stButton button {
+    background: #5483B3 !important;
+    color: white !important;
+    border-radius: 14px !important;
+    border: none !important;
+    font-weight: 600 !important;
+    width: 100% !important;
+}
+
+/* MAIN CARD */
+.flash-card {
+    background: rgba(255,255,255,0.92);
+    border-radius: 24px;
+    padding: 35px;
+    box-shadow: 0 12px 30px rgba(2,16,36,0.18);
+    margin-top: 25px;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* TITLES */
+.main-title {
+    font-size: 42px;
+    font-weight: 700;
+    color: #021024;
+    text-align: center;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #052659;
+    text-align: center;
+    margin-bottom: 20px;
+}

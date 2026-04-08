@@ -1,0 +1,7 @@
+[theme]
+base="light"
+primaryColor="#5483B3"
+backgroundColor="#C1E8FF"
+secondaryBackgroundColor="#7DA0CA"
+textColor="#021024"
+font="monospace"
